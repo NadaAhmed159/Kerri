@@ -1,0 +1,248 @@
+/* & common styles  */
+body {
+  font-family: "Nunito", sans-serif;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+span {
+  font-family: "Montserrat", sans-serif;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 0;
+}
+:root {
+  --main-color: #e65f78;
+  --primary-text-color: #212529;
+  --secondary-text-color: #6c757d;
+  --border-color: #e8e8e8;
+  --section-padding: 3.75rem;
+  --bg-section: #f8f9fa;
+}
+a,
+button {
+  color: inherit;
+  text-decoration: none;
+  cursor: pointer;
+  font-family: inherit;
+}
+ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
+/*& start common styles */
+.section-head p {
+  max-width: 540px;
+  color: var(--secondary-text-color);
+  margin-block: 0.75rem;
+}
+
+/*& end common styles */
+
+/*& start nav */
+
+nav {
+  background: #00000099;
+}
+nav .navbar-brand img {
+  width: 5rem;
+}
+nav .navbar-nav .nav-item a {
+  color: white;
+  transition: all 0.3s;
+}
+nav .navbar-nav .nav-item a:hover,
+nav .navbar-nav .nav-item a.active {
+  color: var(--main-color);
+}
+nav .navbar-toggler:focus {
+  box-shadow: none;
+  border: none;
+}
+/*& end nav */
+
+/*& start header */
+header {
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.7)), url(../images/imgi_16_header-bg.jpg);
+  background-position: center;
+  background-size: cover;
+}
+header .content h1 {
+  font-size: 2rem;
+}
+header .content p {
+  max-width: 33.75rem;
+  line-height: 1.8125rem;
+}
+header .content a {
+  transition: all 0.3s;
+}
+header .content i {
+  bottom: 0.625rem;
+}
+
+/*& end header */
+
+/*& start about */
+
+.about {
+  padding-block: var(--section-padding);
+  margin-block: 2.5rem;
+}
+.about .content h3 span {
+  color: var(--main-color);
+}
+.about .content p {
+  color: var(--secondary-text-color);
+}
+.about .content li {
+  border: 0.125rem solid #ddd;
+  width: 2.5rem;
+  height: 2.5rem;
+  color: var(--primary-text-color);
+  transition: all 0.3s;
+}
+.about .content li:hover {
+  border-color: var(--main-color);
+  color: var(--main-color);
+}
+/*& end about */
+
+/*& start services */
+
+.services {
+  background-color: var(--bg-section);
+  padding-block: var(--section-padding);
+}
+.services .content .info {
+  border: 0.0625rem solid #ddd;
+}
+.services .content .info:hover h3:after {
+  width: 90px;
+}
+.services .content .info i {
+  color: var(--main-color);
+}
+.services .content .info h3:after {
+  content: "";
+  width: 40px;
+  height: 2px;
+  background: var(--main-color);
+  bottom: -15px;
+  left: 50%;
+  transform: translate(-50%);
+  position: absolute;
+  transition: all 0.4s;
+}
+/*& end services */
+
+/*& start client */
+.client {
+  padding-block: var(--section-padding);
+  background-color: var(--bg-section);
+}
+.client .carousel .carousel-indicators {
+  bottom: -3.125rem;
+}
+.client .carousel .carousel-indicators [data-bs-target] {
+  background-color: #efacb9;
+  width: 25px;
+  border: 1px solid transparent;
+  border-radius: 999px;
+}
+.client .carousel .carousel-indicators [data-bs-target].active {
+  background-color: var(--main-color);
+  width: 40px;
+}
+.client .carousel .content i {
+  color: var(--main-color);
+}
+.client .carousel .content p {
+  color: var(--secondary-text-color);
+  max-width: 650px;
+}
+.client .carousel .content p:last-child {
+  color: var(--primary-text-color);
+}
+/*& end client */
+/* & start portfolio */
+.portfolio {
+  padding-block: var(--section-padding);
+}
+.portfolio .nav .nav-link {
+  border: 1px solid transparent;
+  border-radius: 999px;
+  margin-inline: 0.25rem;
+  color: var(--primary-text-color);
+  transition: all 0.4s;
+}
+.portfolio .nav .nav-link.active,
+.portfolio .nav .nav-link:hover {
+  background-color: var(--main-color);
+  color: #fff;
+}
+.portfolio .item:hover .overlay {
+  opacity: 1 !important;
+}
+.portfolio .item:hover .overlay div {
+  bottom: 50%;
+  transform: translateY(50%);
+}
+.portfolio .item .overlay div {
+  bottom: 0;
+  transition: all 0.4s;
+}
+.portfolio .item .overlay {
+  background-color: rgba(0, 0, 0, 0.5);
+  inset: 0;
+  transition: all 0.5s;
+}
+/* & end portfolio */
+
+/*****& blog *****/ 
+
+.blog{
+  background-color: var(--bg-section);
+}
+.blog .card .card-text span{
+  color: var(--main-color);
+}
+/*****& End blog *****/
+
+
+/* &start contact */
+
+.contact {
+  padding-block: var(--section-padding);
+}
+.contact .form-control {
+  box-shadow: none;
+  border: .125rem solid #ddd;
+}
+.contact .form-control:focus {
+  border-color: var(--main-color);
+}
+.contact .form-control::placeholder {
+  font-size: 16px;
+}
+.contact textarea {
+  resize: none;
+  columns: 4;
+}
+.contact button {
+ background-color: var(--main-color);
+ border: none;
+}
+
+/* & end contact */
